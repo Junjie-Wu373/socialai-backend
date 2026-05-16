@@ -1,0 +1,19 @@
+# Binaries
+*.exe
+*.out
+/socialai
+
+# Environment and secrets
+.env
+*.env
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+
+# Go build cache
+vendor/
+
+# IDE
+.idea/
+.vscode/
